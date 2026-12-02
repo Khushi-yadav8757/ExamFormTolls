@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://examformtools.example.com/sitemap.xml
