@@ -1,80 +1,167 @@
-# ExamFormTools — Everything for Your Exams
+# 🎓 ExamFormTools – Everything for Your Exams
 
-**ExamFormTools** is a fast, responsive, privacy-first web platform built for Indian students, competitive exam aspirants, and government job applicants.
+<p align="center">
+  A modern, fast, and privacy-first student utility platform built for Indian students, competitive exam aspirants, and government job applicants.
+</p>
 
-## Key Features Implemented
+<p align="center">
+  <b>Free Tools | No Login | Privacy First | Mobile Friendly</b>
+</p>
 
-1. **Photo Tools (100% Browser-Local Canvas Processing)**
-   - **Photo Resizer** (UPSC, SSC, IBPS, NTA, RRB presets, custom px, target Max KB compression, Name & Date of Photo strip)
-   - **Signature Resizer** (Auto-crop, white paper cleanup, black/blue ink sharpening, 10–20 KB compression)
-   - **Image Compressor** (Target KB & quality compression with size-saved metrics)
-   - **Image Cropper** (Visual crop bounds, rotate 90°, flip horizontal, JPG/PNG export)
-   - **JPG to PNG** & **PNG to JPG** (with background fill color picker)
-   - **Image to PDF** (Multi-page marksheet/certificate PDF builder)
-   - **Passport Photo Maker** (Single 3.5×4.5 cm or printable 4×6 and A4 sheets with JPG & PDF export)
+---
 
-2. **PDF Tools (100% Browser-Local via `pdf-lib` & `pdfjs-dist`)**
-   - **PDF Compressor** (Lossless stream cleanup + scanned PDF DPI/JPEG re-compression)
-   - **PDF Merger** (Reorder and combine multiple PDFs)
-   - **PDF Splitter** (Extract custom page ranges like `1-3, 5` or split every page)
-   - **Image to PDF**
-   - **PDF Page Preview** (Render real PDF pages on canvas)
-   - **PDF to Image** (Export PDF pages as PNG or JPG at up to 2× resolution)
+## 🌟 About the Project
 
-3. **Calculators (10 Calculators)**
-   - Age Calculator (with Central Govt category relaxation check), Percentage Calculator, Marks Calculator, CGPA Calculator, GPA Calculator, Average Calculator, Date Calculator, Simple Interest, Compound Interest, and EMI Calculator.
+**ExamFormTools** is an all-in-one online utility platform designed to simplify examination form filling and document preparation for Indian students.
 
-4. **Student Tools (8 Utilities)**
-   - Resume Builder (with live A4 preview & downloadable vector PDF), Resume Templates, Cover Letter Generator (offline structured templates), Word Counter, Character Counter, Typing Speed Test (live WPM, accuracy %, and countdown timer), Study Timetable Maker, and Exam Preparation Planner.
+From resizing passport photographs and signatures to compressing PDFs and preparing exam-ready documents, ExamFormTools provides essential utilities in one convenient platform.
 
-5. **Admin-Managed Official Exam & Scholarship Directory**
-   - Government Jobs (Central, State, Railway, Banking, Police, Teaching)
-   - Admit Cards, Exam Results (Board, University, Govt), Exam Forms, and Scholarships (Government, State, Private)
-   - Every entry displays `lastVerified` and links directly to verified `.gov.in`, `.nic.in`, `.ac.in`, or official foundation domains without fabricated deadlines or vacancy counts.
+Our goal is to make exam application processes easier, faster, and accessible to everyone.
 
-## Tech Stack
+## 🚀 Key Features
 
-- React 19 + TypeScript + Vite
-- Tailwind CSS v4
-- `lucide-react` icons
-- `pdf-lib` + `pdfjs-dist` (bundled local Web Worker — zero external server calls)
-- Browser-native HTML5 Canvas, FileReader, Blob, and `localStorage`
+### 📸 1. Photo & Image Tools
 
-## Static Content Management (Updating Jobs, Results & Scholarships)
+All image processing happens locally in the browser using Canvas technology.
 
-Because this application runs as a zero-backend static site, all directory records live in:
-- `src/data/contentRegistry.ts`
+- **Photo Resizer:** Resize photos using UPSC, SSC, IBPS, NTA and RRB presets.
+- **Signature Resizer:** Resize, crop and optimize signatures for online applications.
+- **Image Compressor:** Compress images to a target KB size.
+- **Image Cropper:** Crop, rotate and flip images with JPG/PNG export.
+- **JPG to PNG Converter:** Convert JPG images into PNG.
+- **PNG to JPG Converter:** Convert PNG images into JPG with background color selection.
+- **Image to PDF:** Convert images into PDF documents.
+- **Passport Photo Maker:** Create passport-size photographs and printable photo sheets.
 
-To update a job notice, admit card link, result portal, or scholarship entry:
-1. Open `src/data/contentRegistry.ts`.
-2. Update `LAST_VERIFIED_DATE` and edit or append an object in `GOVERNMENT_JOBS_DATA`, `ADMIT_CARDS_DATA`, `EXAM_RESULTS_DATA`, `EXAM_FORMS_DATA`, or `SCHOLARSHIPS_DATA`.
-3. Only include verified official URLs and factual details.
-4. Run `npm run lint` and `npm run build` to verify and regenerate `dist/`.
+### 📄 2. PDF Tools
 
-## Features Requiring Future External Integration
+Browser-based PDF utilities for managing examination documents.
 
-The static edition intentionally avoids paid APIs and unauthenticated backends:
-- **Automated Live Exam Scraping / Feeds**: Currently managed statically in `src/data/contentRegistry.ts`. Connecting an authenticated backend CMS (e.g., Supabase, Firebase, or a Node/PostgreSQL API) would allow live admin publishing without rebuilding.
-- **Newsletter Email Delivery**: The newsletter form validates emails and consent locally. To send actual emails, connect the form submission handler to a static-friendly mailing provider (such as Buttondown, Mailchimp, or a serverless webhook).
-- **Contact Form Relay**: Validates inputs locally; attach a serverless endpoint (Formspree / Resend / backend API) for automated ticket forwarding.
+- **PDF Compressor:** Reduce PDF file size.
+- **PDF Merger:** Combine multiple PDF documents.
+- **PDF Processing:** Work with documents directly in the browser.
 
-## Local Setup & Build
+### 🧮 3. Student Utility Tools
+
+- Age Calculator
+- Percentage Calculator
+- Word Counter
+
+### 🏛️ 4. Government Exam Resources
+
+Organized sections for Indian students and government job aspirants:
+
+- Latest Government Jobs
+- Admit Cards
+- Examination Results
+- Exam Forms
+- Scholarships
+
+Exam-related updates should use official source links and verified publication information.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React | Frontend development |
+| TypeScript | Type-safe development |
+| Vite | Fast development and build |
+| Tailwind CSS | Responsive UI styling |
+| HTML5 & CSS3 | Web structure and styling |
+| JavaScript | Application functionality |
+| Canvas API | Browser-local image processing |
+| pdf-lib | PDF generation and processing |
+| PDF.js | PDF rendering and processing |
+
+## 🔐 Privacy & Security
+
+Privacy is a core principle of ExamFormTools.
+
+- Image processing happens locally in the browser.
+- No compulsory login or registration.
+- No payment system.
+- No paid APIs required.
+- User images are not uploaded to external servers for image processing.
+
+## 🎨 Design & User Experience
+
+- Modern blue, white and navy color scheme.
+- Clean and professional interface.
+- Fully responsive layout.
+- Mobile, tablet and desktop compatibility.
+- Simple navigation and easy-to-use tools.
+- SEO-friendly page structure.
+
+## 🎯 Project Objectives
+
+1. Simplify government examination form filling.
+2. Provide free photo and signature resizing tools.
+3. Help students prepare documents according to examination requirements.
+4. Provide useful PDF and image utilities.
+5. Make examination resources accessible through one platform.
+
+## 💻 Installation & Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Khushi-yadav8757/ExamFormTools.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd ExamFormTools
+```
+
+Install dependencies:
 
 ```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-Verify types and build static assets:
+Build the production version:
 
 ```bash
-npm run lint
 npm run build
 ```
 
-## Free Deployment on GitHub Pages
+## 🌐 Deployment
 
-1. Push the project to a GitHub repository (`main` branch).
-2. If deploying to a project path (`https://<username>.github.io/<repo>/`), set `base: './'` in `vite.config.ts` so all relative assets and the PDF.js worker load cleanly.
-3. In GitHub **Settings → Pages → Build and deployment**, choose **GitHub Actions**.
-4. Add `.github/workflows/deploy.yml` running `npm ci && npm run build` and deploying `./dist` via `actions/deploy-pages@v4`.
+The project can be deployed for free using GitHub Pages or another static hosting platform.
+
+## 📂 Repository
+
+GitHub: https://github.com/Khushi-yadav8757/ExamFormTools
+
+## 🔮 Future Enhancements
+
+- More examination-specific photo and signature presets.
+- Additional PDF utilities.
+- More student productivity tools.
+- Improved exam notification filtering.
+- Additional government examination resources.
+
+## 🤝 Contributing
+
+Contributions, suggestions and feature requests are welcome!
+
+If you have ideas to improve ExamFormTools, feel free to fork this repository and submit a pull request.
+
+## 📜 License
+
+This project is open-source. A license can be added to define the terms of reuse and distribution.
+
+---
+
+<p align="center">
+  <b>ExamFormTools – Everything for Your Exams! 🎓</b>
+  <br>
+  Made with ❤️ for Indian Students
+</p>
