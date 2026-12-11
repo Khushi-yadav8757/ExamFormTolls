@@ -1,6 +1,12 @@
 # 🎓 ExamFormTools – Everything for Your Exams
 
 <p align="center">
+  <a href="https://khushi-yadav8757.github.io/ExamFormTolls/" target="_blank">
+    <img src="https://img.shields.io/badge/🌐-Live%20Demo-blue?style=for-the-badge" alt="Live Demo">
+  </a>
+</p>
+
+<p align="center">
   A modern, fast, and privacy-first student utility platform built for Indian students, competitive exam aspirants, and government job applicants.
 </p>
 
@@ -15,6 +21,8 @@
 **ExamFormTools** is an all-in-one online utility platform designed to simplify examination form filling and document preparation for Indian students.
 
 From resizing passport photographs and signatures to compressing PDFs and preparing exam-ready documents, ExamFormTools provides essential utilities in one convenient platform.
+
+🚀 **Live Website:** https://khushi-yadav8757.github.io/ExamFormTolls/
 
 Our goal is to make exam application processes easier, faster, and accessible to everyone.
 
@@ -102,43 +110,49 @@ Privacy is a core principle of ExamFormTools.
 
 ## 💻 Installation & Setup
 
-Clone the repository:
+**Clone the repository:**
 
 ```bash
 git clone https://github.com/Khushi-yadav8757/ExamFormTools.git
 ```
 
-Navigate to the project directory:
+**Navigate to the project directory:**
 
 ```bash
 cd ExamFormTools
 ```
 
-Install dependencies:
+**Install dependencies:**
 
 ```bash
 npm install
 ```
 
-Start the development server:
+**Start the development server:**
 
 ```bash
 npm run dev
 ```
 
-Build the production version:
+**Build the production version:**
 
 ```bash
 npm run build
 ```
 
-## 🌐 Deployment
+## 🌐 Live Demo & Deployment
 
-The project can be deployed for free using GitHub Pages or another static hosting platform.
+<https://khushi-yadav8757.github.io/ExamFormTolls/>
+
+The project is deployed using GitHub Pages.
 
 ## 📂 Repository
 
-GitHub: https://github.com/Khushi-yadav8757/ExamFormTools
+**GitHub Repository:**  
+https://github.com/Khushi-yadav8757/ExamFormTools
+
+**Live Website:**  
+https://khushi-yadav8757.github.io/ExamFormTolls/
 
 ## 🔮 Future Enhancements
 
